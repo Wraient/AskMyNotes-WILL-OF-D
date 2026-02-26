@@ -1,0 +1,67 @@
+CHEMISTRY NOTES
+
+1.  Atomic Structure
+
+Atom consists of: - Proton - Neutron - Electron
+
+Atomic number = Number of protons Mass number = Protons + Neutrons
+
+Bohr Model: Electrons revolve in fixed orbits.
+
+Quantum Numbers: - Principal (n) - Azimuthal (l) - Magnetic (m) - Spin
+(s)
+
+2.  Periodic Table
+
+Modern periodic law: Properties of elements are periodic function of
+atomic number.
+
+Groups and Periods
+
+Trends: - Atomic radius decreases across period - Electronegativity
+increases across period
+
+3.  Chemical Bonding
+
+Ionic Bond: Transfer of electrons
+
+Covalent Bond: Sharing of electrons
+
+VSEPR theory: Predicts shape of molecules
+
+Hybridization: sp, sp2, sp3
+
+4.  States of Matter
+
+Gas laws:
+
+Boyle’s Law: P proportional to 1/V
+
+Charles Law: V proportional to T
+
+Ideal Gas Equation: PV = nRT
+
+5.  Thermochemistry
+
+Enthalpy: Delta H (ΔH)
+
+Exothermic reaction: Releases heat
+
+Endothermic reaction: Absorbs heat
+
+6.  Organic Chemistry
+
+Hydrocarbons: - Alkanes - Alkenes - Alkynes
+
+Functional Groups: - Alcohol (-OH) - Carboxylic Acid (-COOH) - Aldehyde
+(-CHO)
+
+Isomerism: - Structural - Geometrical
+
+7.  Chemical Kinetics
+
+Rate of reaction: Rate = change in concentration / time
+
+Factors: - Temperature - Concentration - Catalyst
+
+Arrhenius Equation: k = Ae^(-Ea/RT)

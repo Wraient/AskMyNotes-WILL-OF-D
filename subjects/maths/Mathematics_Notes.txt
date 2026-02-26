@@ -1,0 +1,95 @@
+MATHEMATICS NOTES
+
+1.  Algebra
+
+1.1 Sets and Relations
+
+A set is a well-defined collection of objects. Example: A = {1,2,3,4}
+
+Types of sets: - Finite Set - Infinite Set - Empty Set - Subset -
+Universal Set
+
+Operations on Sets: - Union (A ∪ B) - Intersection (A ∩ B) - Complement
+(A’) - Difference (A - B)
+
+Relations: A relation R from set A to B is a subset of A × B.
+
+Types of relations: - Reflexive - Symmetric - Transitive - Equivalence
+Relation
+
+1.2 Functions
+
+A function is a mapping between two sets where each input has exactly
+one output.
+
+Types: - One-one (Injective) - Onto (Surjective) - Bijective - Many-one
+
+Composite Function: (f ∘ g)(x) = f(g(x))
+
+Inverse Function: f⁻¹(x) exists only if f is bijective.
+
+1.3 Quadratic Equations
+
+Standard form: ax² + bx + c = 0
+
+Solution formula: x = [-b ± √(b² - 4ac)] / 2a
+
+Discriminant: D = b² - 4ac
+
+If D > 0 → Real and distinct roots If D = 0 → Real and equal roots If D
+< 0 → Complex roots
+
+2.  Calculus
+
+2.1 Limits
+
+Limit of a function describes the value approached by the function as x
+approaches a point.
+
+lim(x→a) f(x)
+
+Important limits: lim(x→0) (sin x / x) = 1 lim(x→0) ((1 + x)^(1/x)) = e
+
+2.2 Derivatives
+
+Derivative represents rate of change.
+
+If y = f(x) dy/dx = limit (h→0) [f(x+h) - f(x)] / h
+
+Basic derivatives: d/dx (xⁿ) = nxⁿ⁻¹ d/dx (sin x) = cos x d/dx (cos x) =
+-sin x d/dx (eˣ) = eˣ
+
+Applications: - Finding maxima and minima - Tangent and normal -
+Increasing/decreasing functions
+
+2.3 Integration
+
+Integration is reverse of differentiation.
+
+∫xⁿ dx = xⁿ⁺¹ / (n+1)
+
+∫sin x dx = -cos x ∫cos x dx = sin x
+
+Definite Integral: ∫a to b f(x) dx
+
+Applications: - Area under curve - Volume of solids - Physics problems
+
+3.  Matrices and Determinants
+
+Matrix: A rectangular array of numbers.
+
+Types: - Row Matrix - Column Matrix - Square Matrix - Identity Matrix
+
+Determinant: |A| = ad - bc
+
+Inverse: A⁻¹ = (1/|A|) adj(A)
+
+4.  Probability
+
+Probability = Favorable outcomes / Total outcomes
+
+0 ≤ P(A) ≤ 1
+
+Conditional Probability: P(A|B) = P(A ∩ B) / P(B)
+
+Bayes Theorem: P(A|B) = [P(B|A) P(A)] / P(B)

@@ -1,0 +1,276 @@
+AskMyNotes+/
+├── README.md
+├── .gitignore
+├── .env.example
+├── docker-compose.yml
+│
+├── frontend/
+│   ├── package.json
+│   ├── next.config.js
+│   ├── tailwind.config.js
+│   ├── tsconfig.json
+│   ├── .env.local.example
+│   ├── components.json
+│   │
+│   ├── app/
+│   │   ├── layout.tsx
+│   │   ├── page.tsx
+│   │   ├── globals.css
+│   │   │
+│   │   ├── dashboard/
+│   │   │   ├── page.tsx
+│   │   │   └── loading.tsx
+│   │   │
+│   │   ├── subject/
+│   │   │   └── [id]/
+│   │   │       ├── page.tsx
+│   │   │       ├── chat/
+│   │   │       │   └── page.tsx
+│   │   │       └── study-mode/
+│   │   │           └── page.tsx
+│   │   │
+│   │   └── api/
+│   │       └── health/
+│   │           └── route.ts
+│   │
+│   ├── components/
+│   │   ├── ui/
+│   │   │   ├── button.tsx
+│   │   │   ├── input.tsx
+│   │   │   ├── card.tsx
+│   │   │   ├── badge.tsx
+│   │   │   ├── dialog.tsx
+│   │   │   ├── dropdown-menu.tsx
+│   │   │   └── toast.tsx
+│   │   │
+│   │   ├── layout/
+│   │   │   ├── header.tsx
+│   │   │   ├── sidebar.tsx
+│   │   │   └── mobile-nav.tsx
+│   │   │
+│   │   ├── subject/
+│   │   │   ├── subject-creator.tsx
+│   │   │   ├── subject-selector.tsx
+│   │   │   └── subject-card.tsx
+│   │   │
+│   │   ├── upload/
+│   │   │   ├── file-uploader.tsx
+│   │   │   ├── youtube-ingestor.tsx
+│   │   │   └── upload-progress.tsx
+│   │   │
+│   │   ├── chat/
+│   │   │   ├── chat-interface.tsx
+│   │   │   ├── message-bubble.tsx
+│   │   │   ├── citation-card.tsx 🔒
+│   │   │   ├── confidence-badge.tsx 🔒
+│   │   │   └── refusal-display.tsx 🔒
+│   │   │
+│   │   └── study/
+│   │       ├── mcq-display.tsx
+│   │       ├── mcq-card.tsx
+│   │       ├── short-answer-card.tsx
+│   │       └── study-mode-layout.tsx
+│   │
+│   ├── lib/
+│   │   ├── utils.ts
+│   │   ├── validations.ts
+│   │   ├── constants.ts 🔒
+│   │   │
+│   │   ├── api/
+│   │   │   ├── client.ts
+│   │   │   ├── types.ts 🔒
+│   │   │   ├── subjects.ts
+│   │   │   ├── upload.ts
+│   │   │   ├── chat.ts 🔐
+│   │   │   └── study-mode.ts
+│   │   │
+│   │   └── stores/
+│   │       ├── subject-store.ts
+│   │       └── chat-store.ts
+│   │
+│   └── hooks/
+│       ├── use-subjects.ts
+│       ├── use-chat.ts
+│       ├── use-upload.ts
+│       └── use-study-mode.ts
+│
+├── backend/
+│   ├── requirements.txt
+│   ├── main.py
+│   ├── .env.example
+│   ├── Dockerfile
+│   │
+│   ├── app/
+│   │   ├── __init__.py
+│   │   ├── config.py 🔐
+│   │   ├── dependencies.py
+│   │   ├── exceptions.py
+│   │   │
+│   │   ├── core/
+│   │   │   ├── __init__.py
+│   │   │   ├── settings.py 🔐
+│   │   │   ├── security.py 🔐
+│   │   │   ├── constants.py 🔒
+│   │   │   └── logging.py
+│   │   │
+│   │   ├── models/
+│   │   │   ├── __init__.py
+│   │   │   ├── schemas.py 🔒
+│   │   │   ├── requests.py 🔒
+│   │   │   └── responses.py 🔒
+│   │   │
+│   │   ├── api/
+│   │   │   ├── __init__.py
+│   │   │   ├── deps.py 🔐
+│   │   │   │
+│   │   │   ├── v1/
+│   │   │   │   ├── __init__.py
+│   │   │   │   ├── api.py
+│   │   │   │   │
+│   │   │   │   ├── endpoints/
+│   │   │   │   │   ├── __init__.py
+│   │   │   │   │   ├── subjects.py 🔐
+│   │   │   │   │   ├── upload.py 🔐
+│   │   │   │   │   ├── ingest.py 🔐
+│   │   │   │   │   ├── chat.py 🔒🧠
+│   │   │   │   │   └── study_mode.py 🔒🧠
+│   │   │   │   │
+│   │   │   │   └── middleware/
+│   │   │   │       ├── __init__.py
+│   │   │   │       ├── cors.py
+│   │   │   │       └── validation.py 🔐
+│   │   │   │
+│   │   │   └── health/
+│   │   │       └── health.py
+│   │   │
+│   │   ├── services/
+│   │   │   ├── __init__.py
+│   │   │   ├── subjects.py 🔐
+│   │   │   ├── documents.py 🔐
+│   │   │   ├── ingestion.py 🔐
+│   │   │   │
+│   │   │   ├── rag/
+│   │   │   │   ├── __init__.py
+│   │   │   │   ├── retrieval.py 🔒🧠
+│   │   │   │   ├── generation.py 🔒🧠
+│   │   │   │   ├── confidence.py 🔒🧠
+│   │   │   │   └── study_generator.py 🔒🧠
+│   │   │   │
+│   │   │   ├── embeddings/
+│   │   │   │   ├── __init__.py
+│   │   │   │   ├── azure_client.py 🧠
+│   │   │   │   ├── chunker.py 🧠
+│   │   │   │   └── embedder.py 🧠
+│   │   │   │
+│   │   │   ├── extractors/
+│   │   │   │   ├── __init__.py
+│   │   │   │   ├── pdf_extractor.py
+│   │   │   │   ├── ocr_extractor.py
+│   │   │   │   └── youtube_extractor.py
+│   │   │   │
+│   │   │   └── storage/
+│   │   │       ├── __init__.py
+│   │   │       ├── supabase_client.py 🔐
+│   │   │       └── file_manager.py 🔐
+│   │   │
+│   │   ├── database/
+│   │   │   ├── __init__.py
+│   │   │   ├── connection.py 🔐
+│   │   │   ├── migrations.sql 🔒
+│   │   │   │
+│   │   │   ├── repositories/
+│   │   │   │   ├── __init__.py
+│   │   │   │   ├── base.py 🔐
+│   │   │   │   ├── subjects.py 🔐
+│   │   │   │   ├── documents.py 🔐
+│   │   │   │   └── chunks.py 🔒🧠
+│   │   │   │
+│   │   │   └── models/
+│   │   │       ├── __init__.py
+│   │   │       ├── subjects.py 🔒
+│   │   │       ├── documents.py 🔒
+│   │   │       └── chunks.py 🔒
+│   │   │
+│   │   ├── prompts/
+│   │   │   ├── __init__.py
+│   │   │   ├── system_prompts.py 🔒🧠
+│   │   │   ├── chat_prompts.py 🔒🧠
+│   │   │   ├── study_prompts.py 🔒🧠
+│   │   │   └── refusal_templates.py 🔒🧠
+│   │   │
+│   │   └── utils/
+│   │       ├── __init__.py
+│   │       ├── validators.py 🔐
+│   │       ├── formatters.py
+│   │       └── helpers.py
+│   │
+│   └── tests/
+│       ├── __init__.py
+│       ├── conftest.py
+│       │
+│       ├── test_api/
+│       │   ├── __init__.py
+│       │   ├── test_subjects.py 🔐
+│       │   ├── test_upload.py 🔐
+│       │   ├── test_chat.py 🔒🧠
+│       │   └── test_study_mode.py 🔒🧠
+│       │
+│       ├── test_services/
+│       │   ├── __init__.py
+│       │   ├── test_retrieval.py 🔒🧠
+│       │   ├── test_generation.py 🔒🧠
+│       │   └── test_isolation.py 🔒🧠
+│       │
+│       └── test_database/
+│           ├── __init__.py
+│           ├── test_subjects.py 🔐
+│           ├── test_chunks.py 🔒🧠
+│           └── test_isolation.py 🔒🧠
+│
+├── infra/
+│   ├── azure/
+│   │   ├── app-service.bicep
+│   │   ├── openai.bicep
+│   │   └── parameters.json 🔐
+│   │
+│   ├── supabase/
+│   │   ├── schema.sql 🔒
+│   │   ├── migrations/
+│   │   │   ├── 001_initial_schema.sql 🔒
+│   │   │   ├── 002_pgvector_setup.sql 🔒🧠
+│   │   │   └── 003_indexes.sql 🔒🧠
+│   │   │
+│   │   └── policies/
+│   │       └── rls_policies.sql 🔐
+│   │
+│   └── vercel/
+│       ├── vercel.json
+│       └── build.sh
+│
+├── docs/
+│   ├── api.md 🔒
+│   ├── architecture.md 🔒
+│   ├── database.md 🔒
+│   ├── deployment.md 🔒
+│   ├── plan.md 🔒
+│   ├── PRD.md 🔒
+│   ├── rag.md 🔒🧠
+│   └── security.md 🔒🔐
+│
+├── ai-rules/
+│   ├── api.rules.md 🔒
+│   ├── database.rules.md 🔒
+│   ├── prompt.rules.md 🔒🧠
+│   └── scope.rules.md 🔒
+│
+├── .github/
+│   ├── copilot-instruction.md 🔒
+│   └── workflows/
+│       ├── deploy-frontend.yml
+│       └── deploy-backend.yml
+│
+└── scripts/
+    ├── setup-dev.sh
+    ├── deploy.sh
+    ├── seed-data.py
+    └── test-isolation.py 🔒🧠

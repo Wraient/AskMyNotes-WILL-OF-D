@@ -1,0 +1,69 @@
+PHYSICS NOTES
+
+1.  Kinematics
+
+1.1 Motion in One Dimension
+
+Distance – scalar quantity Displacement – vector quantity
+
+Speed = Distance / Time Velocity = Displacement / Time Acceleration =
+Change in velocity / Time
+
+Equations of motion: v = u + at s = ut + 1/2 at^2 v^2 = u^2 + 2as
+
+2.  Laws of Motion
+
+2.1 Newton’s Laws
+
+First Law (Inertia) Second Law (F = ma) Third Law (Action = Reaction)
+
+Force = mass × acceleration
+
+Momentum: p = mv
+
+Impulse: J = F × t
+
+3.  Work, Energy and Power
+
+Work = Force × Displacement W = F × s
+
+Kinetic Energy: KE = 1/2 mv^2
+
+Potential Energy: PE = mgh
+
+Power: P = Work / Time
+
+Law of Conservation of Energy: Energy can neither be created nor
+destroyed.
+
+4.  Gravitation
+
+Universal Law: F = Gm1m2 / r^2
+
+Acceleration due to gravity: g = 9.8 m/s^2
+
+5.  Thermodynamics
+
+Heat: Q = mcΔT
+
+First Law: ΔQ = ΔU + W
+
+Types of Processes: - Isothermal - Adiabatic - Isobaric - Isochoric
+
+6.  Electricity
+
+Ohm’s Law: V = IR
+
+Electric Power: P = VI
+
+Series: R = R1 + R2
+
+Parallel: 1/R = 1/R1 + 1/R2
+
+7.  Magnetism
+
+Magnetic field around current: B ∝ I
+
+Right-hand thumb rule
+
+Electromagnetic induction: E = -dΦ/dt
